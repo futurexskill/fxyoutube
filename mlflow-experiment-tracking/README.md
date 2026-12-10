@@ -5,15 +5,15 @@ Resources for the FutureX Skills video on MLflow experiment tracking.
 | File | What it is |
 |---|---|
 | [`mlflow-experiment-tracking.ipynb`](mlflow-experiment-tracking.ipynb) | The full notebook from the video, tested end to end on MLflow 3.18 |
-| [`prompts.md`](prompts.md) | The four prompts used to generate the code with Gemini in Colab |
+| [`prompts.md`](prompts.md) | The seven prompts (T1–T7) used to generate the code with Gemini in Colab |
 
 **Open in Colab:** https://colab.research.google.com/github/futurexskill/fxyoutube/blob/main/mlflow-experiment-tracking/mlflow-experiment-tracking.ipynb
 
 ## What you'll build
 - Log parameters, metrics and tags for a scikit-learn model (KNN on iris)
-- Fix the MLflow 3 *skops* error when saving the model (trusted types, or pickle)
+- Fix the MLflow 3 *skops* error when saving the model (trusted types) and the old `artifact_path` argument
 - Log a confusion-matrix chart and the model with a signature and input example
-- Open the MLflow UI inside Colab and compare two runs
+- Open the MLflow UI inside Colab, explore runs, artifacts and logged models, and compare two runs
 
 ## MLflow 3 changes that break older tutorials
 - Runs are stored in `mlflow.db` (SQLite), not an `mlruns` folder
