@@ -28,5 +28,6 @@ One folder per video. Each video description links to its folder.
 | PySpark joins explained: broadcast, anti and cross joins (Databricks) | [pyspark-joins-databricks](pyspark-joins-databricks/) |
 | What is Databricks? A beginner's guide to Databricks and Apache Spark | [what-is-databricks](what-is-databricks/) |
 | AI engineer roadmap 2026: skills, tools and projects | [ai-engineer-roadmap-2026](ai-engineer-roadmap-2026/) |
+| Claude tested GPT-6.3 Astra: a coding tutorial, rebuilt from the video alone | [gpt-astra-video-to-notebook](gpt-astra-video-to-notebook/) |
 
 More courses: https://futurexskills.com
