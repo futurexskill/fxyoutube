@@ -11,5 +11,6 @@ One folder per video. Each video description links to its folder.
 | Hadoop interview questions and answers (HDFS, MapReduce, YARN, Hive) | [hadoop-interview-questions](hadoop-interview-questions/) |
 | How to design an AI agent before you write code (+ 9 best practices) | [ai-agent-design-before-code](ai-agent-design-before-code/) |
 | AI Agent Design Patterns Explained (with Architecture) | [ai-agent-design-patterns](ai-agent-design-patterns/) |
+| AI Agent Memory and Multi-Agent Systems Explained | [ai-agent-memory-multi-agent](ai-agent-memory-multi-agent/) |
 
 More courses: https://futurexskills.com
