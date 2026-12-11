@@ -1,0 +1,4 @@
+# pin scikit-learn to the version that saved your pickles, e.g. scikit-learn==1.5.2
+scikit-learn
+numpy
+google-cloud-storage

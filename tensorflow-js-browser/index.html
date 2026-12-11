@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ML model in the browser (TensorFlow.js)</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs/dist/tf.min.js"></script>
+  <script src="knn.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0a1226; color: #f4f8ff; max-width: 520px; margin: 60px auto; }
+    input, button { font-size: 18px; padding: 6px 10px; margin: 6px 0; }
+    #out { font-size: 22px; margin-top: 18px; color: #fbbf24; }
+  </style>
+</head>
+<body>
+  <h1>Will this customer buy?</h1>
+  <p>The model runs in your browser: nothing is sent to a server.</p>
+  <label>Age <input id="age" type="number" value="40"></label><br>
+  <label>Salary <input id="salary" type="number" value="20000"></label><br>
+  <button id="go" disabled>Predict</button>
+  <div id="out">loading the model…</div>
+  <script>
+    fetch('model.json').then(r => r.json()).then(model => {
+      const out = document.getElementById('out'), go = document.getElementById('go');
+      out.textContent = 'model loaded (TensorFlow.js backend: ' + tf.getBackend() + ')';
+      go.disabled = false;
+      go.onclick = () => {
+        const age = +document.getElementById('age').value, salary = +document.getElementById('salary').value;
+        const { proba, prediction } = knnPredict(tf, model, age, salary);
+        out.textContent = 'prediction ' + prediction + ' (probability of buying ' + proba.toFixed(2) + ')';
+      };
+    });
+  </script>
+</body>
+</html>

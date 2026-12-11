@@ -12,5 +12,12 @@ One folder per video. Each video description links to its folder.
 | How to design an AI agent before you write code (+ 9 best practices) | [ai-agent-design-before-code](ai-agent-design-before-code/) |
 | AI Agent Design Patterns Explained (with Architecture) | [ai-agent-design-patterns](ai-agent-design-patterns/) |
 | AI Agent Memory and Multi-Agent Systems Explained | [ai-agent-memory-multi-agent](ai-agent-memory-multi-agent/) |
+| PySpark in Google Colab: free Spark 4 setup + your first DataFrame | [pyspark-google-colab](pyspark-google-colab/) |
+| Hive partitioning vs bucketing (hands-on Hadoop lab) | [hive-partitioning-bucketing](hive-partitioning-bucketing/) |
+| Hadoop explained: HDFS, MapReduce and YARN | [hadoop-hdfs-mapreduce-yarn](hadoop-hdfs-mapreduce-yarn/) |
+| Google Cloud Dataproc: create a Hadoop & Spark cluster | [dataproc-create-cluster](dataproc-create-cluster/) |
+| Spark RDD vs DataFrame | [spark-rdd-vs-dataframe](spark-rdd-vs-dataframe/) |
+| Deploy a machine learning model as a REST API (Flask + Cloud Run) | [ml-model-rest-api](ml-model-rest-api/) |
+| TensorFlow.js: run a machine learning model in the browser | [tensorflow-js-browser](tensorflow-js-browser/) |
 
 More courses: https://futurexskills.com
