@@ -27,5 +27,6 @@ One folder per video. Each video description links to its folder.
 | Delta Lake OPTIMIZE, VACUUM and liquid clustering: hands-on lab | [delta-lake-optimize-vacuum-liquid-clustering](delta-lake-optimize-vacuum-liquid-clustering/) |
 | PySpark joins explained: broadcast, anti and cross joins (Databricks) | [pyspark-joins-databricks](pyspark-joins-databricks/) |
 | What is Databricks? A beginner's guide to Databricks and Apache Spark | [what-is-databricks](what-is-databricks/) |
+| AI engineer roadmap 2026: skills, tools and projects | [ai-engineer-roadmap-2026](ai-engineer-roadmap-2026/) |
 
 More courses: https://futurexskills.com
