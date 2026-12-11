@@ -22,5 +22,10 @@ One folder per video. Each video description links to its folder.
 | RAG tutorial in Python: embeddings, vector database and Q&A in Colab | [rag-python-embeddings-vector-database](rag-python-embeddings-vector-database/) |
 | Build an MCP server in Python (FastMCP) and connect an AI agent | [mcp-server-python-fastmcp](mcp-server-python-fastmcp/) |
 | OpenAI API Python tutorial: build a chatbot with memory in Colab | [openai-api-python-chatbot](openai-api-python-chatbot/) |
+| Lakeflow Declarative Pipelines (DLT) hands-on lab: bronze, silver, gold | [databricks-lakeflow-declarative-pipelines](databricks-lakeflow-declarative-pipelines/) |
+| Delta Lake MERGE INTO and Change Data Feed: hands-on lab | [delta-lake-merge-change-data-feed](delta-lake-merge-change-data-feed/) |
+| Delta Lake OPTIMIZE, VACUUM and liquid clustering: hands-on lab | [delta-lake-optimize-vacuum-liquid-clustering](delta-lake-optimize-vacuum-liquid-clustering/) |
+| PySpark joins explained: broadcast, anti and cross joins (Databricks) | [pyspark-joins-databricks](pyspark-joins-databricks/) |
+| What is Databricks? A beginner's guide to Databricks and Apache Spark | [what-is-databricks](what-is-databricks/) |
 
 More courses: https://futurexskills.com
