@@ -9,5 +9,6 @@ One folder per video. Each video description links to its folder.
 | Auto Loader vs COPY INTO: incremental ingestion in Databricks | [databricks-copy-into-vs-auto-loader](databricks-copy-into-vs-auto-loader/) |
 | LLM as a Judge: build an eval set and catch regressions (Google Colab + OpenAI) | [llm-as-a-judge-evals](llm-as-a-judge-evals/) |
 | Hadoop interview questions and answers (HDFS, MapReduce, YARN, Hive) | [hadoop-interview-questions](hadoop-interview-questions/) |
+| How to design an AI agent before you write code (+ 9 best practices) | [ai-agent-design-before-code](ai-agent-design-before-code/) |
 
 More courses: https://futurexskills.com
