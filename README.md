@@ -19,5 +19,8 @@ One folder per video. Each video description links to its folder.
 | Spark RDD vs DataFrame | [spark-rdd-vs-dataframe](spark-rdd-vs-dataframe/) |
 | Deploy a machine learning model as a REST API (Flask + Cloud Run) | [ml-model-rest-api](ml-model-rest-api/) |
 | TensorFlow.js: run a machine learning model in the browser | [tensorflow-js-browser](tensorflow-js-browser/) |
+| RAG tutorial in Python: embeddings, vector database and Q&A in Colab | [rag-python-embeddings-vector-database](rag-python-embeddings-vector-database/) |
+| Build an MCP server in Python (FastMCP) and connect an AI agent | [mcp-server-python-fastmcp](mcp-server-python-fastmcp/) |
+| OpenAI API Python tutorial: build a chatbot with memory in Colab | [openai-api-python-chatbot](openai-api-python-chatbot/) |
 
 More courses: https://futurexskills.com
