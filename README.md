@@ -28,6 +28,5 @@ One folder per video. Each video description links to its folder.
 | PySpark joins explained: broadcast, anti and cross joins (Databricks) | [pyspark-joins-databricks](pyspark-joins-databricks/) |
 | What is Databricks? A beginner's guide to Databricks and Apache Spark | [what-is-databricks](what-is-databricks/) |
 | AI engineer roadmap 2026: skills, tools and projects | [ai-engineer-roadmap-2026](ai-engineer-roadmap-2026/) |
-| Build a machine learning classification model in Python (beginner tutorial) | [ml-classification-python](ml-classification-python/) |
 
 More courses: https://futurexskills.com
