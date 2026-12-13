@@ -1,0 +1,5 @@
+[
+  {"order_id": 6005, "order_ts": "2026-12-11 10:02:00", "store": "Web", "country": "DE", "product": "French Press", "qty": 1, "price": 34.00},
+  {"order_id": 6006, "order_ts": "2026-12-11 10:15:00", "store": "Web", "country": "USA", "product": "Coffee Beans", "qty": 3, "price": 12.50},
+  {"order_id": 6007, "order_ts": "2026-12-11 10:21:00", "store": "Web", "country": "IN", "product": "Green Tea", "qty": 2, "price": 6.75}
+]

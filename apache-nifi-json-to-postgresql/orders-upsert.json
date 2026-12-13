@@ -1,0 +1,4 @@
+[
+  {"order_id": 6005, "order_ts": "2026-12-11 10:02:00", "store": "Web", "country": "DE", "product": "French Press", "qty": 5, "price": 34.0},
+  {"order_id": 6008, "order_ts": "2026-12-11 10:40:00", "store": "Web", "country": "FR", "product": "Cold Brew", "qty": 2, "price": 9.9}
+]

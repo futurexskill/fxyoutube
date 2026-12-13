@@ -1,0 +1,6 @@
+[
+  {"order_id": 6001, "order_ts": "2026-12-11 09:05:00", "store": "Downtown", "country": "US", "product": "Coffee Beans", "qty": 2, "price": 12.50},
+  {"order_id": 6002, "order_ts": "2026-12-11 09:12:00", "store": "Harbor", "country": "US", "product": "Green Tea", "qty": 1, "price": 6.75},
+  {"order_id": 6003, "order_ts": "2026-12-11 09:20:00", "store": "Mall", "country": "CA", "product": "Espresso Cups", "qty": 4, "price": 3.20},
+  {"order_id": 6004, "order_ts": "2026-12-11 09:31:00", "store": "Airport", "country": "UK", "product": "Oat Milk", "qty": 3, "price": 2.95}
+]
