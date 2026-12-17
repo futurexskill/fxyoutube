@@ -1,0 +1,21 @@
+product_id,name,category
+1,Laptop,electronics
+2,Headphones,electronics
+3,Monitor,electronics
+4,Keyboard,electronics
+5,Mouse,electronics
+6,Novel,books
+7,Cookbook,books
+8,Atlas,books
+9,Comic,books
+10,Lamp,home
+11,Chair,home
+12,Rug,home
+13,Kettle,home
+14,Ball,sports
+15,Racket,sports
+16,Yoga mat,sports
+17,Bike helmet,sports
+18,Puzzle,toys
+19,Robot kit,toys
+20,Board game,toys

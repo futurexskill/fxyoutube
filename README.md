@@ -30,5 +30,7 @@ One folder per video. Each video description links to its folder.
 | AI engineer roadmap 2026: skills, tools and projects | [ai-engineer-roadmap-2026](ai-engineer-roadmap-2026/) |
 | Claude tested GPT-6.3 Astra: a coding tutorial, rebuilt from the video alone | [gpt-astra-video-to-notebook](gpt-astra-video-to-notebook/) |
 | Apache NiFi hands-on lab: load JSON into PostgreSQL and handle bad data | [apache-nifi-json-to-postgresql](apache-nifi-json-to-postgresql/) |
+| Amazon Data Firehose to S3 as Parquet, queried with Athena (hands-on lab) | [aws-firehose-parquet-athena](aws-firehose-parquet-athena/) |
+| Amazon Redshift Serverless: load with COPY and query S3 with Spectrum (hands-on lab) | [aws-redshift-serverless-spectrum](aws-redshift-serverless-spectrum/) |
 
 More courses: https://futurexskills.com
