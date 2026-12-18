@@ -1,0 +1,69 @@
+{
+  "name": "shop_daily",
+  "parameters": [
+    {"name": "day", "default": "0"},
+    {"name": "flaky", "default": "false"}
+  ],
+  "environments": [{"environment_key": "Default", "spec": {"environment_version": "6"}}],
+  "performance_target": "PERFORMANCE_OPTIMIZED",
+  "queue": {"enabled": true},
+  "max_concurrent_runs": 1,
+  "tasks": [
+    {
+      "task_key": "land_orders",
+      "notebook_task": {
+        "notebook_path": "/Workspace/Users/<you>/S-jobs/jobs/land_orders",
+        "base_parameters": {"run_id": "{{job.run_id}}"}
+      },
+      "environment_key": "Default",
+      "max_retries": 2,
+      "min_retry_interval_millis": 30000,
+      "disable_auto_optimization": true
+    },
+    {
+      "task_key": "refresh_pipeline",
+      "depends_on": [{"task_key": "land_orders"}],
+      "pipeline_task": {"pipeline_id": "<shop_pipeline id>"}
+    },
+    {
+      "task_key": "check_quality",
+      "depends_on": [{"task_key": "refresh_pipeline"}],
+      "notebook_task": {"notebook_path": "/Workspace/Users/<you>/S-jobs/jobs/check_quality"},
+      "environment_key": "Default"
+    },
+    {
+      "task_key": "any_dropped",
+      "depends_on": [{"task_key": "check_quality"}],
+      "condition_task": {"op": "GREATER_THAN", "left": "{{tasks.check_quality.values.dropped}}", "right": "0"}
+    },
+    {
+      "task_key": "log_issue",
+      "depends_on": [{"task_key": "any_dropped", "outcome": "true"}],
+      "notebook_task": {
+        "notebook_path": "/Workspace/Users/<you>/S-jobs/jobs/log_issue",
+        "base_parameters": {"dropped": "{{tasks.check_quality.values.dropped}}", "run_id": "{{job.run_id}}"}
+      },
+      "environment_key": "Default"
+    },
+    {
+      "task_key": "country_reports",
+      "depends_on": [{"task_key": "refresh_pipeline"}],
+      "for_each_task": {
+        "inputs": "[\"IN\", \"UK\", \"SG\", \"US\"]",
+        "concurrency": 2,
+        "task": {
+          "task_key": "country_reports_iteration",
+          "notebook_task": {
+            "notebook_path": "/Workspace/Users/<you>/S-jobs/jobs/country_report",
+            "base_parameters": {"country": "{{input}}"}
+          },
+          "environment_key": "Default"
+        }
+      }
+    }
+  ],
+  "trigger": {
+    "pause_status": "PAUSED",
+    "file_arrival": {"url": "/Volumes/workspace/shop/landing/orders/"}
+  }
+}

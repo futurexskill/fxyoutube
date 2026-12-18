@@ -32,5 +32,9 @@ One folder per video. Each video description links to its folder.
 | Apache NiFi hands-on lab: load JSON into PostgreSQL and handle bad data | [apache-nifi-json-to-postgresql](apache-nifi-json-to-postgresql/) |
 | Amazon Data Firehose to S3 as Parquet, queried with Athena (hands-on lab) | [aws-firehose-parquet-athena](aws-firehose-parquet-athena/) |
 | Amazon Redshift Serverless: load with COPY and query S3 with Spectrum (hands-on lab) | [aws-redshift-serverless-spectrum](aws-redshift-serverless-spectrum/) |
+| Databricks Jobs triggers: schedules and file arrival (hands-on lab) | [databricks-jobs-triggers-file-arrival](databricks-jobs-triggers-file-arrival/) |
+| Databricks Jobs: repair a failed run and add automatic retries (hands-on lab) | [databricks-jobs-retries-repair](databricks-jobs-retries-repair/) |
+| Apache NiFi version control with Git: commit, revert and change versions (hands-on lab) | [apache-nifi-version-control-git](apache-nifi-version-control-git/) |
+| Debug an Apache NiFi pipeline with Data Provenance: find, fix and replay (hands-on lab) | [apache-nifi-debug-data-provenance](apache-nifi-debug-data-provenance/) |
 
 More courses: https://futurexskills.com
