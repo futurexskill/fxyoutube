@@ -1,0 +1,1 @@
+Write cleanup.sh that deletes the API Gateway HTTP API named bedrock-chat-api and the Lambda function bedrock-chat with the AWS CLI, then prints what was deleted. Reply with only the code block.

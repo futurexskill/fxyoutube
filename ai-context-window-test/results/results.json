@@ -1,0 +1,503 @@
+{
+ "needle": "Note from the head librarian: the code for the archive room safe is 4719.",
+ "question": "What is the code for the archive room safe? Reply with just the 4 digits.",
+ "decoys": [
+  [
+   "staff room locker",
+   "2386"
+  ],
+  [
+   "map room cabinet",
+   "5902"
+  ],
+  [
+   "east wing safe",
+   "8143"
+  ],
+  [
+   "basement storage box",
+   "3657"
+  ],
+  [
+   "rare books case",
+   "9271"
+  ],
+  [
+   "front desk drawer",
+   "6418"
+  ]
+ ],
+ "limit": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 155431 tokens. Please reduce the length of the messages.\", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}",
+ "grid": [
+  {
+   "model": "gpt-4o-mini",
+   "len": 2000,
+   "depth": 0,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2299
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 2000,
+   "depth": 25,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2299
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 2000,
+   "depth": 50,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2299
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 2000,
+   "depth": 75,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2299
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 2000,
+   "depth": 100,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2299
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 16000,
+   "depth": 0,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17207
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 16000,
+   "depth": 25,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17207
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 16000,
+   "depth": 50,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17207
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 16000,
+   "depth": 75,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17207
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 16000,
+   "depth": 100,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17207
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 64000,
+   "depth": 0,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70724
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 64000,
+   "depth": 25,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70724
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 64000,
+   "depth": 50,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70724
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 64000,
+   "depth": 75,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70724
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 64000,
+   "depth": 100,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70724
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 120000,
+   "depth": 0,
+   "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 133262 tokens. Please reduce the length of the messages.\", 'type': 'in"
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 120000,
+   "depth": 25,
+   "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 133262 tokens. Please reduce the length of the messages.\", 'type': 'in"
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 120000,
+   "depth": 50,
+   "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 133262 tokens. Please reduce the length of the messages.\", 'type': 'in"
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 120000,
+   "depth": 75,
+   "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 133262 tokens. Please reduce the length of the messages.\", 'type': 'in"
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 120000,
+   "depth": 100,
+   "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 133262 tokens. Please reduce the length of the messages.\", 'type': 'in"
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 2000,
+   "depth": 0,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2299
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 2000,
+   "depth": 25,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2299
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 2000,
+   "depth": 50,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2299
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 2000,
+   "depth": 75,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2299
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 2000,
+   "depth": 100,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2299
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 16000,
+   "depth": 0,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17207
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 16000,
+   "depth": 25,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17207
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 16000,
+   "depth": 50,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17207
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 16000,
+   "depth": 75,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17207
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 16000,
+   "depth": 100,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17207
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 64000,
+   "depth": 0,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70724
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 64000,
+   "depth": 25,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70724
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 64000,
+   "depth": 50,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70724
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 64000,
+   "depth": 75,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70724
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 64000,
+   "depth": 100,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70724
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 120000,
+   "depth": 0,
+   "answer": "4719",
+   "ok": true,
+   "tok": 133262
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 120000,
+   "depth": 25,
+   "answer": "4719",
+   "ok": true,
+   "tok": 133262
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 120000,
+   "depth": 50,
+   "answer": "4719",
+   "ok": true,
+   "tok": 133262
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 120000,
+   "depth": 75,
+   "answer": "4719",
+   "ok": true,
+   "tok": 133262
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 120000,
+   "depth": 100,
+   "answer": "4719",
+   "ok": true,
+   "tok": 133262
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 2000,
+   "depth": 0,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2298
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 2000,
+   "depth": 25,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2298
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 2000,
+   "depth": 50,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2298
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 2000,
+   "depth": 75,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2298
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 2000,
+   "depth": 100,
+   "answer": "4719",
+   "ok": true,
+   "tok": 2298
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 16000,
+   "depth": 0,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17206
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 16000,
+   "depth": 25,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17206
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 16000,
+   "depth": 50,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17206
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 16000,
+   "depth": 75,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17206
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 16000,
+   "depth": 100,
+   "answer": "4719",
+   "ok": true,
+   "tok": 17206
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 64000,
+   "depth": 0,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70723
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 64000,
+   "depth": 25,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70723
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 64000,
+   "depth": 50,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70723
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 64000,
+   "depth": 75,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70723
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 64000,
+   "depth": 100,
+   "answer": "4719",
+   "ok": true,
+   "tok": 70723
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 120000,
+   "depth": 0,
+   "answer": "4719",
+   "ok": true,
+   "tok": 133261
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 120000,
+   "depth": 25,
+   "answer": "4719",
+   "ok": true,
+   "tok": 133261
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 120000,
+   "depth": 50,
+   "answer": "4719",
+   "ok": true,
+   "tok": 133261
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 120000,
+   "depth": 75,
+   "answer": "4719",
+   "ok": true,
+   "tok": 133261
+  },
+  {
+   "model": "gpt-5-mini",
+   "len": 120000,
+   "depth": 100,
+   "answer": "4719",
+   "ok": true,
+   "tok": 133261
+  }
+ ]
+}

@@ -36,5 +36,9 @@ One folder per video. Each video description links to its folder.
 | Databricks Jobs: repair a failed run and add automatic retries (hands-on lab) | [databricks-jobs-retries-repair](databricks-jobs-retries-repair/) |
 | Apache NiFi version control with Git: commit, revert and change versions (hands-on lab) | [apache-nifi-version-control-git](apache-nifi-version-control-git/) |
 | Debug an Apache NiFi pipeline with Data Provenance: find, fix and replay (hands-on lab) | [apache-nifi-debug-data-provenance](apache-nifi-debug-data-provenance/) |
+| Amazon Bedrock tutorial: call LLMs from Python and build your own API with Lambda | [amazon-bedrock-python-lambda](amazon-bedrock-python-lambda/) |
+| Databricks AI Engineering, Part 2: Unity Catalog, model aliases, LLM tracing and LLM judges | [databricks-ai-engineering-part2](databricks-ai-engineering-part2/) |
+| Databricks AI Engineering: MLflow experiment tracking and the model registry (Free Edition) | [databricks-mlflow-tracking-registry](databricks-mlflow-tracking-registry/) |
+| Why AI forgets: the context-window test (prompts, code and results) | [ai-context-window-test](ai-context-window-test/) |
 
 More courses: https://futurexskills.com

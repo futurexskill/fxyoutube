@@ -1,0 +1,779 @@
+{
+ "limit": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 155431 tokens. Please reduce the length of the messages.\", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}",
+ "models": [
+  "gpt-4o-mini",
+  "gpt-4.1-mini",
+  "gpt-5-mini"
+ ],
+ "lengths": [
+  2000,
+  16000,
+  64000,
+  120000
+ ],
+ "find": {
+  "gpt-4o-mini": {
+   "2000": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "16000": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "64000": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "120000": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "gpt-4.1-mini": {
+   "2000": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "16000": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "64000": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "120000": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "gpt-5-mini": {
+   "2000": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "16000": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "64000": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "120000": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  }
+ },
+ "find_err": {
+  "gpt-4o-mini": {
+   "2000": false,
+   "16000": false,
+   "64000": false,
+   "120000": true
+  },
+  "gpt-4.1-mini": {
+   "2000": false,
+   "16000": false,
+   "64000": false,
+   "120000": false
+  },
+  "gpt-5-mini": {
+   "2000": false,
+   "16000": false,
+   "64000": false,
+   "120000": false
+  }
+ },
+ "tokens": {
+  "2000": 2299,
+  "16000": 17207,
+  "64000": 70724,
+  "120000": 133262
+ },
+ "words": {
+  "2000": 1648,
+  "16000": 12439,
+  "64000": 49069,
+  "120000": 91837
+ },
+ "latest": {
+  "gpt-4o-mini": {
+   "2000": [
+    {
+     "ok": true,
+     "answer": "9926",
+     "truth": "9926",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "2662",
+     "truth": "2662",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "4453",
+     "truth": "4453",
+     "err": false
+    }
+   ],
+   "16000": [
+    {
+     "ok": true,
+     "answer": "6569",
+     "truth": "6569",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "7480",
+     "truth": "7480",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "5238",
+     "truth": "5238",
+     "err": false
+    }
+   ],
+   "64000": [
+    {
+     "ok": false,
+     "answer": "5188",
+     "truth": "6485",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "2362",
+     "truth": "2362",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "7479",
+     "truth": "1258",
+     "err": false
+    }
+   ],
+   "120000": [
+    {
+     "ok": false,
+     "answer": null,
+     "truth": "4928",
+     "err": true
+    },
+    {
+     "ok": false,
+     "answer": null,
+     "truth": "7556",
+     "err": true
+    },
+    {
+     "ok": false,
+     "answer": null,
+     "truth": "7150",
+     "err": true
+    }
+   ]
+  },
+  "gpt-4.1-mini": {
+   "2000": [
+    {
+     "ok": true,
+     "answer": "9926",
+     "truth": "9926",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "2662",
+     "truth": "2662",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "4453",
+     "truth": "4453",
+     "err": false
+    }
+   ],
+   "16000": [
+    {
+     "ok": false,
+     "answer": "2167",
+     "truth": "6569",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "7880",
+     "truth": "7480",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "1072",
+     "truth": "5238",
+     "err": false
+    }
+   ],
+   "64000": [
+    {
+     "ok": false,
+     "answer": "5188",
+     "truth": "6485",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "9667",
+     "truth": "2362",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "7479",
+     "truth": "1258",
+     "err": false
+    }
+   ],
+   "120000": [
+    {
+     "ok": false,
+     "answer": "9360",
+     "truth": "4928",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "5519",
+     "truth": "7556",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "6173",
+     "truth": "7150",
+     "err": false
+    }
+   ]
+  },
+  "gpt-5-mini": {
+   "2000": [
+    {
+     "ok": true,
+     "answer": "9926",
+     "truth": "9926",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "2662",
+     "truth": "2662",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "4453",
+     "truth": "4453",
+     "err": false
+    }
+   ],
+   "16000": [
+    {
+     "ok": true,
+     "answer": "6569",
+     "truth": "6569",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "7480",
+     "truth": "7480",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "5238",
+     "truth": "5238",
+     "err": false
+    }
+   ],
+   "64000": [
+    {
+     "ok": true,
+     "answer": "6485",
+     "truth": "6485",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "2362",
+     "truth": "2362",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "1258",
+     "truth": "1258",
+     "err": false
+    }
+   ],
+   "120000": [
+    {
+     "ok": true,
+     "answer": "4928",
+     "truth": "4928",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "7556",
+     "truth": "7556",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "7150",
+     "truth": "7150",
+     "err": false
+    }
+   ]
+  }
+ },
+ "count": {
+  "gpt-4o-mini": {
+   "2000": [
+    {
+     "ok": true,
+     "answer": "0",
+     "truth": "0",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "3",
+     "truth": "0",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "0",
+     "truth": "0",
+     "err": false
+    }
+   ],
+   "16000": [
+    {
+     "ok": false,
+     "answer": "10",
+     "truth": "8",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "6",
+     "truth": "2",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "10",
+     "truth": "8",
+     "err": false
+    }
+   ],
+   "64000": [
+    {
+     "ok": false,
+     "answer": "12",
+     "truth": "36",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "15",
+     "truth": "48",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "12",
+     "truth": "31",
+     "err": false
+    }
+   ],
+   "120000": [
+    {
+     "ok": false,
+     "answer": null,
+     "truth": "79",
+     "err": true
+    },
+    {
+     "ok": false,
+     "answer": null,
+     "truth": "74",
+     "err": true
+    },
+    {
+     "ok": false,
+     "answer": null,
+     "truth": "78",
+     "err": true
+    }
+   ]
+  },
+  "gpt-4.1-mini": {
+   "2000": [
+    {
+     "ok": true,
+     "answer": "0",
+     "truth": "0",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "0",
+     "truth": "0",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "0",
+     "truth": "0",
+     "err": false
+    }
+   ],
+   "16000": [
+    {
+     "ok": false,
+     "answer": "9",
+     "truth": "8",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "2",
+     "truth": "2",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "10",
+     "truth": "8",
+     "err": false
+    }
+   ],
+   "64000": [
+    {
+     "ok": false,
+     "answer": "22",
+     "truth": "36",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "38",
+     "truth": "48",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "22",
+     "truth": "31",
+     "err": false
+    }
+   ],
+   "120000": [
+    {
+     "ok": false,
+     "answer": "52",
+     "truth": "79",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "52",
+     "truth": "74",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "52",
+     "truth": "78",
+     "err": false
+    }
+   ]
+  },
+  "gpt-5-mini": {
+   "2000": [
+    {
+     "ok": true,
+     "answer": "0",
+     "truth": "0",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "0",
+     "truth": "0",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "0",
+     "truth": "0",
+     "err": false
+    }
+   ],
+   "16000": [
+    {
+     "ok": false,
+     "answer": "4",
+     "truth": "8",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "2",
+     "truth": "2",
+     "err": false
+    },
+    {
+     "ok": true,
+     "answer": "8",
+     "truth": "8",
+     "err": false
+    }
+   ],
+   "64000": [
+    {
+     "ok": false,
+     "answer": "75",
+     "truth": "36",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "I cannot reliably count occurrences without programmatic sea",
+     "truth": "48",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "50",
+     "truth": "31",
+     "err": false
+    }
+   ],
+   "120000": [
+    {
+     "ok": false,
+     "answer": "I can count that, but I need to search the log. Do you want ",
+     "truth": "79",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "93",
+     "truth": "74",
+     "err": false
+    },
+    {
+     "ok": false,
+     "answer": "120",
+     "truth": "78",
+     "err": false
+    }
+   ]
+  }
+ },
+ "stale": [
+  {
+   "model": "gpt-4o-mini",
+   "len": 64000,
+   "answer": "5188",
+   "codes": [
+    "5419",
+    "9596",
+    "1682",
+    "5188",
+    "6485"
+   ],
+   "index": 3
+  },
+  {
+   "model": "gpt-4o-mini",
+   "len": 64000,
+   "answer": "7479",
+   "codes": [
+    "2785",
+    "8547",
+    "9184",
+    "7479",
+    "1258"
+   ],
+   "index": 3
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 16000,
+   "answer": "2167",
+   "codes": [
+    "4925",
+    "4090",
+    "2167",
+    "5097",
+    "6569"
+   ],
+   "index": 2
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 16000,
+   "answer": "7880",
+   "codes": [
+    "3497",
+    "6950",
+    "7316",
+    "7880",
+    "7480"
+   ],
+   "index": 3
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 16000,
+   "answer": "1072",
+   "codes": [
+    "7258",
+    "3470",
+    "3665",
+    "1072",
+    "5238"
+   ],
+   "index": 3
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 64000,
+   "answer": "5188",
+   "codes": [
+    "5419",
+    "9596",
+    "1682",
+    "5188",
+    "6485"
+   ],
+   "index": 3
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 64000,
+   "answer": "9667",
+   "codes": [
+    "2830",
+    "1147",
+    "9667",
+    "3836",
+    "2362"
+   ],
+   "index": 2
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 64000,
+   "answer": "7479",
+   "codes": [
+    "2785",
+    "8547",
+    "9184",
+    "7479",
+    "1258"
+   ],
+   "index": 3
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 120000,
+   "answer": "9360",
+   "codes": [
+    "2942",
+    "9356",
+    "9360",
+    "8880",
+    "4928"
+   ],
+   "index": 2
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 120000,
+   "answer": "5519",
+   "codes": [
+    "4498",
+    "6769",
+    "5519",
+    "5880",
+    "7556"
+   ],
+   "index": 2
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "len": 120000,
+   "answer": "6173",
+   "codes": [
+    "7081",
+    "6173",
+    "2210",
+    "5767",
+    "7150"
+   ],
+   "index": 1
+  }
+ ]
+}

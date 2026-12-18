@@ -1,0 +1,1 @@
+Now write stream.py: use converse_stream with global.amazon.nova-2-lite-v1:0 in us-east-1 to write a 60-word product description for a smart water bottle. Print the text as it arrives, then print the token usage from the metadata event. Reply with only the code block.

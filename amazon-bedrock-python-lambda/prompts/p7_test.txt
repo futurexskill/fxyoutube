@@ -1,0 +1,1 @@
+Write test.sh that reads the URL from api_url.txt and uses curl to POST {"prompt": "Give me one tip for writing a good prompt."} as JSON, piping the response to jq. Reply with only the code block.

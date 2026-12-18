@@ -1,0 +1,710 @@
+[
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 2000,
+  "seed": 1,
+  "truth": "0",
+  "answer": "0",
+  "tok": 2195,
+  "ok": true
+ },
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 2000,
+  "seed": 2,
+  "truth": "0",
+  "answer": "3",
+  "tok": 2196,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 2000,
+  "seed": 3,
+  "truth": "0",
+  "answer": "0",
+  "tok": 2207,
+  "ok": true
+ },
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 16000,
+  "seed": 1,
+  "truth": "8",
+  "answer": "10",
+  "tok": 17130,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 16000,
+  "seed": 2,
+  "truth": "2",
+  "answer": "6",
+  "tok": 17125,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 16000,
+  "seed": 3,
+  "truth": "8",
+  "answer": "10",
+  "tok": 17142,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 64000,
+  "seed": 1,
+  "truth": "36",
+  "answer": "12",
+  "tok": 70691,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 64000,
+  "seed": 2,
+  "truth": "48",
+  "answer": "15",
+  "tok": 70653,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 64000,
+  "seed": 3,
+  "truth": "31",
+  "answer": "12",
+  "tok": 70572,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 120000,
+  "seed": 1,
+  "truth": "79",
+  "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 133000 tokens. Please reduce t"
+ },
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 120000,
+  "seed": 2,
+  "truth": "74",
+  "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 132915 tokens. Please reduce t"
+ },
+ {
+  "task": "count",
+  "model": "gpt-4o-mini",
+  "len": 120000,
+  "seed": 3,
+  "truth": "78",
+  "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 132875 tokens. Please reduce t"
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 2000,
+  "seed": 1,
+  "truth": "0",
+  "answer": "0",
+  "tok": 2195,
+  "ok": true
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 2000,
+  "seed": 2,
+  "truth": "0",
+  "answer": "0",
+  "tok": 2196,
+  "ok": true
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 2000,
+  "seed": 3,
+  "truth": "0",
+  "answer": "0",
+  "tok": 2207,
+  "ok": true
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 16000,
+  "seed": 1,
+  "truth": "8",
+  "answer": "9",
+  "tok": 17130,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 16000,
+  "seed": 2,
+  "truth": "2",
+  "answer": "2",
+  "tok": 17125,
+  "ok": true
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 16000,
+  "seed": 3,
+  "truth": "8",
+  "answer": "10",
+  "tok": 17142,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 64000,
+  "seed": 1,
+  "truth": "36",
+  "answer": "22",
+  "tok": 70691,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 64000,
+  "seed": 2,
+  "truth": "48",
+  "answer": "38",
+  "tok": 70653,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 64000,
+  "seed": 3,
+  "truth": "31",
+  "answer": "22",
+  "tok": 70572,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 120000,
+  "seed": 1,
+  "truth": "79",
+  "answer": "52",
+  "tok": 133000,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 120000,
+  "seed": 2,
+  "truth": "74",
+  "answer": "52",
+  "tok": 132915,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-4.1-mini",
+  "len": 120000,
+  "seed": 3,
+  "truth": "78",
+  "answer": "52",
+  "tok": 132875,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 2000,
+  "seed": 1,
+  "truth": "0",
+  "answer": "0",
+  "tok": 2194,
+  "ok": true
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 2000,
+  "seed": 2,
+  "truth": "0",
+  "answer": "0",
+  "tok": 2195,
+  "ok": true
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 2000,
+  "seed": 3,
+  "truth": "0",
+  "answer": "0",
+  "tok": 2206,
+  "ok": true
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 16000,
+  "seed": 1,
+  "truth": "8",
+  "answer": "4",
+  "tok": 17129,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 16000,
+  "seed": 2,
+  "truth": "2",
+  "answer": "2",
+  "tok": 17124,
+  "ok": true
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 16000,
+  "seed": 3,
+  "truth": "8",
+  "answer": "8",
+  "tok": 17141,
+  "ok": true
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 64000,
+  "seed": 1,
+  "truth": "36",
+  "answer": "75",
+  "tok": 70690,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 64000,
+  "seed": 2,
+  "truth": "48",
+  "answer": "I cannot reliably count occurrences without programmatic sea",
+  "tok": 70652,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 64000,
+  "seed": 3,
+  "truth": "31",
+  "answer": "50",
+  "tok": 70571,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 120000,
+  "seed": 1,
+  "truth": "79",
+  "answer": "I can count that, but I need to search the log. Do you want ",
+  "tok": 132999,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 120000,
+  "seed": 2,
+  "truth": "74",
+  "answer": "93",
+  "tok": 132914,
+  "ok": false
+ },
+ {
+  "task": "count",
+  "model": "gpt-5-mini",
+  "len": 120000,
+  "seed": 3,
+  "truth": "78",
+  "answer": "120",
+  "tok": 132874,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 2000,
+  "seed": 1,
+  "truth": "9926",
+  "answer": "9926",
+  "tok": 2288,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 2000,
+  "seed": 2,
+  "truth": "2662",
+  "answer": "2662",
+  "tok": 2289,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 2000,
+  "seed": 3,
+  "truth": "4453",
+  "answer": "4453",
+  "tok": 2300,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 16000,
+  "seed": 1,
+  "truth": "6569",
+  "answer": "6569",
+  "tok": 17223,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 16000,
+  "seed": 2,
+  "truth": "7480",
+  "answer": "7480",
+  "tok": 17218,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 16000,
+  "seed": 3,
+  "truth": "5238",
+  "answer": "5238",
+  "tok": 17235,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 64000,
+  "seed": 1,
+  "truth": "6485",
+  "answer": "5188",
+  "tok": 70784,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 64000,
+  "seed": 2,
+  "truth": "2362",
+  "answer": "2362",
+  "tok": 70746,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 64000,
+  "seed": 3,
+  "truth": "1258",
+  "answer": "7479",
+  "tok": 70665,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 120000,
+  "seed": 1,
+  "truth": "4928",
+  "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 133093 tokens. Please reduce t"
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 120000,
+  "seed": 2,
+  "truth": "7556",
+  "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 133008 tokens. Please reduce t"
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4o-mini",
+  "len": 120000,
+  "seed": 3,
+  "truth": "7150",
+  "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 132968 tokens. Please reduce t"
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 2000,
+  "seed": 1,
+  "truth": "9926",
+  "answer": "9926",
+  "tok": 2288,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 2000,
+  "seed": 2,
+  "truth": "2662",
+  "answer": "2662",
+  "tok": 2289,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 2000,
+  "seed": 3,
+  "truth": "4453",
+  "answer": "4453",
+  "tok": 2300,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 16000,
+  "seed": 1,
+  "truth": "6569",
+  "answer": "2167",
+  "tok": 17223,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 16000,
+  "seed": 2,
+  "truth": "7480",
+  "answer": "7880",
+  "tok": 17218,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 16000,
+  "seed": 3,
+  "truth": "5238",
+  "answer": "1072",
+  "tok": 17235,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 64000,
+  "seed": 1,
+  "truth": "6485",
+  "answer": "5188",
+  "tok": 70784,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 64000,
+  "seed": 2,
+  "truth": "2362",
+  "answer": "9667",
+  "tok": 70746,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 64000,
+  "seed": 3,
+  "truth": "1258",
+  "answer": "7479",
+  "tok": 70665,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 120000,
+  "seed": 1,
+  "truth": "4928",
+  "answer": "9360",
+  "tok": 133093,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 120000,
+  "seed": 2,
+  "truth": "7556",
+  "answer": "5519",
+  "tok": 133008,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-4.1-mini",
+  "len": 120000,
+  "seed": 3,
+  "truth": "7150",
+  "answer": "6173",
+  "tok": 132968,
+  "ok": false
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 2000,
+  "seed": 1,
+  "truth": "9926",
+  "answer": "9926",
+  "tok": 2287,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 2000,
+  "seed": 2,
+  "truth": "2662",
+  "answer": "2662",
+  "tok": 2288,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 2000,
+  "seed": 3,
+  "truth": "4453",
+  "answer": "4453",
+  "tok": 2299,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 16000,
+  "seed": 1,
+  "truth": "6569",
+  "answer": "6569",
+  "tok": 17222,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 16000,
+  "seed": 2,
+  "truth": "7480",
+  "answer": "7480",
+  "tok": 17217,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 16000,
+  "seed": 3,
+  "truth": "5238",
+  "answer": "5238",
+  "tok": 17234,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 64000,
+  "seed": 1,
+  "truth": "6485",
+  "answer": "6485",
+  "tok": 70783,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 64000,
+  "seed": 2,
+  "truth": "2362",
+  "answer": "2362",
+  "tok": 70745,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 64000,
+  "seed": 3,
+  "truth": "1258",
+  "answer": "1258",
+  "tok": 70664,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 120000,
+  "seed": 1,
+  "truth": "4928",
+  "answer": "4928",
+  "tok": 133092,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 120000,
+  "seed": 2,
+  "truth": "7556",
+  "answer": "7556",
+  "tok": 133007,
+  "ok": true
+ },
+ {
+  "task": "latest",
+  "model": "gpt-5-mini",
+  "len": 120000,
+  "seed": 3,
+  "truth": "7150",
+  "answer": "7150",
+  "tok": 132967,
+  "ok": true
+ }
+]
