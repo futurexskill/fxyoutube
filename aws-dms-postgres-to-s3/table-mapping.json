@@ -1,0 +1,11 @@
+{
+  "rules": [
+    {
+      "rule-type": "selection",
+      "rule-id": "1",
+      "rule-name": "orders-only",
+      "object-locator": { "schema-name": "public", "table-name": "orders" },
+      "rule-action": "include"
+    }
+  ]
+}

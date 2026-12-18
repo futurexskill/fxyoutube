@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "WriteToTheLabBucket",
+      "Effect": "Allow",
+      "Action": ["s3:PutObject", "s3:DeleteObject", "s3:PutObjectTagging"],
+      "Resource": "arn:aws:s3:::dea-n8-dms-*/*"
+    },
+    {
+      "Sid": "ListTheLabBucket",
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::dea-n8-dms-*"
+    },
+    {
+      "Sid": "ReadTheDmsSecret",
+      "Effect": "Allow",
+      "Action": "secretsmanager:GetSecretValue",
+      "Resource": "arn:aws:secretsmanager:us-east-1:*:secret:dea-n8-dms-secret-*"
+    }
+  ]
+}

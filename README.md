@@ -41,5 +41,6 @@ One folder per video. Each video description links to its folder.
 | Databricks AI Engineering: MLflow experiment tracking and the model registry (Free Edition) | [databricks-mlflow-tracking-registry](databricks-mlflow-tracking-registry/) |
 | Why AI forgets: the context-window test (prompts, code and results) | [ai-context-window-test](ai-context-window-test/) |
 | Amazon DynamoDB: Streams to Lambda, Query vs Scan, GSI and TTL (hands-on lab) | [aws-dynamodb-streams-lambda](aws-dynamodb-streams-lambda/) |
+| AWS DMS: PostgreSQL to S3 with change data capture, Parquet and Athena (hands-on lab) | [aws-dms-postgres-to-s3](aws-dms-postgres-to-s3/) |
 
 More courses: https://futurexskills.com

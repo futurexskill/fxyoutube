@@ -1,0 +1,5 @@
+{
+  "DataFormat": "parquet",
+  "ParquetVersion": "parquet-2-0",
+  "CdcMaxBatchInterval": 60
+}
