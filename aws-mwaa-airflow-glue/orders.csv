@@ -1,0 +1,9 @@
+order_id,customer_id,amount,status
+1,C001,25.50,placed
+2,C002,,shipped
+3,C003,99.00, Shipped
+4,C001,12.75,DELIVERED
+5,C004,-5.00,placed
+6,C005,40.00,placed
+7,C002,18.20,cancelled
+8,C006,63.10, delivered
