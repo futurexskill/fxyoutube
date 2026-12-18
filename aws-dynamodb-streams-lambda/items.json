@@ -1,0 +1,6 @@
+{"customer_id": "C001", "order_ts": "2026-12-01T10:00:00Z", "status": "SHIPPED", "amount": 42.5, "city": "Boston"}
+{"customer_id": "C001", "order_ts": "2026-12-02T14:30:00Z", "status": "PLACED", "amount": 18, "city": "Boston"}
+{"customer_id": "C002", "order_ts": "2026-12-01T08:15:00Z", "status": "SHIPPED", "amount": 120, "city": "Denver"}
+{"customer_id": "C002", "order_ts": "2026-12-03T11:45:00Z", "status": "PLACED", "amount": 64.99, "city": "Denver"}
+{"customer_id": "C003", "order_ts": "2026-11-20T09:00:00Z", "status": "SHIPPED", "amount": 9.99, "city": "Austin", "expires_at": 1764000000}
+{"customer_id": "C003", "order_ts": "2026-12-04T16:20:00Z", "status": "PLACED", "amount": 230, "city": "Austin"}
