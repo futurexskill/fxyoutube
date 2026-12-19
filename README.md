@@ -45,5 +45,6 @@ One folder per video. Each video description links to its folder.
 | Amazon MWAA: an Airflow DAG that runs a Glue job (managed Airflow, VPC + NAT, timed clean-up; hands-on lab) | [aws-mwaa-airflow-glue](aws-mwaa-airflow-glue/) |
 | Amazon Athena + Apache Iceberg: UPDATE, DELETE, MERGE, time travel, OPTIMIZE (hands-on lab) | [aws-athena-iceberg](aws-athena-iceberg/) |
 | Amazon S3: storage classes + lifecycle rules (prices, 128 KB / minimum-duration trap, versions, clean-up; hands-on lab) | [aws-s3-lifecycle-storage-classes](aws-s3-lifecycle-storage-classes/) |
+| AWS event-driven data pipeline: S3 → EventBridge → Step Functions → Glue Data Quality → Athena → SNS (capstone; hands-on lab) | [aws-capstone-data-pipeline](aws-capstone-data-pipeline/) |
 
 More courses: https://futurexskills.com

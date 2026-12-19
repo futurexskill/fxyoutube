@@ -1,0 +1,40 @@
+{
+  "Comment": "dea-n12: a file lands in raw/ -> Glue ETL with a data quality gate -> Athena daily summary in reports/. Any failure -> SNS alert.",
+  "StartAt": "Glue ETL + quality gate",
+  "States": {
+    "Glue ETL + quality gate": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::glue:startJobRun.sync",
+      "Parameters": {
+        "JobName": "dea-n12-etl",
+        "Arguments": { "--bucket.$": "$.detail.bucket.name", "--key.$": "$.detail.object.key" }
+      },
+      "ResultPath": "$.glue",
+      "Catch": [ { "ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "Alert on failure" } ],
+      "Next": "Athena daily summary"
+    },
+    "Athena daily summary": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::athena:startQueryExecution.sync",
+      "Parameters": {
+        "QueryString": "SELECT sale_date, category, COUNT(*) AS orders, ROUND(SUM(amount), 2) AS revenue FROM dea_n12.curated_sales WHERE sale_date = (SELECT MAX(sale_date) FROM dea_n12.curated_sales) GROUP BY sale_date, category ORDER BY revenue DESC",
+        "WorkGroup": "primary",
+        "ResultConfiguration": { "OutputLocation": "s3://BUCKET/reports/" }
+      },
+      "ResultPath": "$.athena",
+      "Catch": [ { "ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "Alert on failure" } ],
+      "End": true
+    },
+    "Alert on failure": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::sns:publish",
+      "Parameters": {
+        "TopicArn": "TOPIC_ARN",
+        "Subject": "dea-n12 pipeline failed",
+        "Message.$": "States.Format('File {} was rejected. {}', $.detail.object.key, $.error.Cause)"
+      },
+      "Next": "Pipeline failed"
+    },
+    "Pipeline failed": { "Type": "Fail", "Error": "PipelineFailed", "Cause": "See the SNS alert and the Glue job run" }
+  }
+}

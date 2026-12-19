@@ -1,0 +1,6 @@
+sale_id,sale_date,product_id,category,amount
+3001,2026-12-19,P-205,electronics,129.00
+3002,2026-12-19,P-412,toys,-24.99
+3003,2026-12-19,,books,18.50
+3004,2026-12-19,P-310,garden,42.75
+3005,2026-12-19,P-520,electronics,-349.00
