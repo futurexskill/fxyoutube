@@ -44,5 +44,6 @@ One folder per video. Each video description links to its folder.
 | AWS DMS: PostgreSQL to S3 with change data capture, Parquet and Athena (hands-on lab) | [aws-dms-postgres-to-s3](aws-dms-postgres-to-s3/) |
 | Amazon MWAA: an Airflow DAG that runs a Glue job (managed Airflow, VPC + NAT, timed clean-up; hands-on lab) | [aws-mwaa-airflow-glue](aws-mwaa-airflow-glue/) |
 | Amazon Athena + Apache Iceberg: UPDATE, DELETE, MERGE, time travel, OPTIMIZE (hands-on lab) | [aws-athena-iceberg](aws-athena-iceberg/) |
+| Amazon S3: storage classes + lifecycle rules (prices, 128 KB / minimum-duration trap, versions, clean-up; hands-on lab) | [aws-s3-lifecycle-storage-classes](aws-s3-lifecycle-storage-classes/) |
 
 More courses: https://futurexskills.com
