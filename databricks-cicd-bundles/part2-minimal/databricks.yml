@@ -1,0 +1,10 @@
+bundle:
+  name: shop_reports
+
+include:
+  - resources/*.yml
+
+targets:
+  dev:
+    mode: development
+    default: true

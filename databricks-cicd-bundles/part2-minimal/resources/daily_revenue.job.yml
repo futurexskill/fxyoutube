@@ -1,0 +1,8 @@
+resources:
+  jobs:
+    daily_revenue:
+      name: daily_revenue
+      tasks:
+        - task_key: build_report
+          notebook_task:
+            notebook_path: ../notebooks/daily_revenue.py

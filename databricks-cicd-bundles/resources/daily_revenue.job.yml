@@ -1,0 +1,13 @@
+resources:
+  jobs:
+    daily_revenue:
+      name: daily_revenue
+      schedule:
+        quartz_cron_expression: "0 0 6 * * ?"
+        timezone_id: UTC
+      tasks:
+        - task_key: build_report
+          notebook_task:
+            notebook_path: ../notebooks/daily_revenue.py
+            base_parameters:
+              schema: ${var.schema}

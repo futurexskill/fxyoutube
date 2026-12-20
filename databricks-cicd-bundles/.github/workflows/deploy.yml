@@ -1,0 +1,36 @@
+# .github/workflows/deploy.yml  (copy into the lab repo under .github/workflows/)
+# Pull request into main -> validate the prod target.  Merge (push) into main -> deploy the prod target.
+# Needs three repository secrets (Settings > Secrets and variables > Actions), set by you:
+#   DATABRICKS_HOST           your workspace URL, https://<workspace>.cloud.databricks.com
+#   DATABRICKS_CLIENT_ID      the service principal's application ID
+#   DATABRICKS_CLIENT_SECRET  an OAuth secret generated for that service principal
+name: Deploy bundle
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+env:
+  DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
+  DATABRICKS_CLIENT_ID: ${{ secrets.DATABRICKS_CLIENT_ID }}
+  DATABRICKS_CLIENT_SECRET: ${{ secrets.DATABRICKS_CLIENT_SECRET }}
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: databricks/setup-cli@main
+      - run: databricks bundle validate -t prod
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: databricks/setup-cli@main
+      - run: databricks bundle deploy -t prod

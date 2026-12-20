@@ -48,3 +48,4 @@ One folder per video. Each video description links to its folder.
 | AWS event-driven data pipeline: S3 → EventBridge → Step Functions → Glue Data Quality → Athena → SNS (capstone; hands-on lab) | [aws-capstone-data-pipeline](aws-capstone-data-pipeline/) |
 
 More courses: https://futurexskills.com
+| Databricks CI/CD: Git folders, bundles (Declarative Automation Bundles), dev and prod targets, GitHub Actions workflow (hands-on lab) | [databricks-cicd-bundles](databricks-cicd-bundles/) |
