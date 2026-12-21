@@ -49,5 +49,6 @@ One folder per video. Each video description links to its folder.
 | Databricks CI/CD: Git folders, bundles (Declarative Automation Bundles), dev and prod targets, GitHub Actions workflow (hands-on lab) | [databricks-cicd-bundles](databricks-cicd-bundles/) |
 | LangGraph: build an AI agent with a tool, memory and human approval (Colab, hands-on lab) | [langgraph-agent-memory-human-approval](langgraph-agent-memory-human-approval/) |
 | Function calling and the agent loop from scratch, no framework (Colab, hands-on lab) | [function-calling-agent-loop-from-scratch](function-calling-agent-loop-from-scratch/) |
+| Harness engineering vs prompt engineering in Claude Code: CLAUDE.md rules, a test hook, permissions | [claude-code-harness-vs-prompt-engineering](claude-code-harness-vs-prompt-engineering/) |
 
 More courses: https://futurexskills.com
