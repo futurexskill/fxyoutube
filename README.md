@@ -46,6 +46,7 @@ One folder per video. Each video description links to its folder.
 | Amazon Athena + Apache Iceberg: UPDATE, DELETE, MERGE, time travel, OPTIMIZE (hands-on lab) | [aws-athena-iceberg](aws-athena-iceberg/) |
 | Amazon S3: storage classes + lifecycle rules (prices, 128 KB / minimum-duration trap, versions, clean-up; hands-on lab) | [aws-s3-lifecycle-storage-classes](aws-s3-lifecycle-storage-classes/) |
 | AWS event-driven data pipeline: S3 → EventBridge → Step Functions → Glue Data Quality → Athena → SNS (capstone; hands-on lab) | [aws-capstone-data-pipeline](aws-capstone-data-pipeline/) |
+| Databricks CI/CD: Git folders, bundles (Declarative Automation Bundles), dev and prod targets, GitHub Actions workflow (hands-on lab) | [databricks-cicd-bundles](databricks-cicd-bundles/) |
+| LangGraph: build an AI agent with a tool, memory and human approval (Colab, hands-on lab) | [langgraph-agent-memory-human-approval](langgraph-agent-memory-human-approval/) |
 
 More courses: https://futurexskills.com
-| Databricks CI/CD: Git folders, bundles (Declarative Automation Bundles), dev and prod targets, GitHub Actions workflow (hands-on lab) | [databricks-cicd-bundles](databricks-cicd-bundles/) |
