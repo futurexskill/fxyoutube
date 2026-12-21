@@ -50,5 +50,6 @@ One folder per video. Each video description links to its folder.
 | LangGraph: build an AI agent with a tool, memory and human approval (Colab, hands-on lab) | [langgraph-agent-memory-human-approval](langgraph-agent-memory-human-approval/) |
 | Function calling and the agent loop from scratch, no framework (Colab, hands-on lab) | [function-calling-agent-loop-from-scratch](function-calling-agent-loop-from-scratch/) |
 | Harness engineering vs prompt engineering in Claude Code: CLAUDE.md rules, a test hook, permissions | [claude-code-harness-vs-prompt-engineering](claude-code-harness-vs-prompt-engineering/) |
+| How to deploy a deep learning model today: serving, serverless, ONNX and embeddings | [deep-learning-deployment-today](deep-learning-deployment-today/) |
 
 More courses: https://futurexskills.com
