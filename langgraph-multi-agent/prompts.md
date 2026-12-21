@@ -1,0 +1,16 @@
+# Prompts used in this lab (paste into ChatGPT or any AI assistant)
+
+1. Tools
+Write a Colab cell with two LangChain tools for an online store, using the @tool decorator and a one-line docstring each. get_order(order_id: str) looks the ID up in ORDERS = {"A1001": "shipped, arriving Thursday", "A1002": "processing, ships tomorrow"} and returns "no order with that ID" if missing. search_policies(topic: str) looks topic.lower() up in a dict POLICIES with three keys: "returns": "Items can be returned within 30 days of delivery for a full refund.", "shipping": "Standard shipping takes 3 to 5 business days and is free over $50.", "hours": "Support is open Monday to Friday, 9 am to 6 pm." and returns "no policy on that topic" if missing. Reply with only the code block.
+
+2. make_agent and the two specialists
+Write a function make_agent(system, tools) that builds and returns a compiled LangGraph agent: bind the tools to my existing llm, an "assistant" node that calls it with the system prompt plus the messages, a ToolNode(tools) called "tools", START to assistant, tools_condition from assistant, tools back to assistant, using MessagesState. Then create orders_agent with the system prompt "You are the orders agent. Answer only the order part of the question, in one sentence. Use get_order." and [get_order], and policy_agent with "You are the policy agent. Answer only the policy part of the question, in one sentence. Use search_policies." and [search_policies]. Reply with only the code block.
+
+3. Supervisor and team graph
+Now write a LangGraph supervisor for these two agents. A pydantic model Route with one field next: Literal["orders", "policy", "FINISH"]. A SUPERVISOR system prompt: "You are the supervisor of a store support team. The orders agent answers order questions, the policy agent answers store policy questions. Look at the conversation and pick who should answer the part of the user's question that has no answer yet. Reply FINISH when every part has been answered." A supervisor node calls llm.with_structured_output(Route) and returns {"next": route.next}. TeamState extends MessagesState with next: str. A helper run_specialist(agent, name) returns a node that invokes the agent on the messages and returns its last answer as an AIMessage with name=name. Build a StateGraph(TeamState) called team with nodes supervisor, orders and policy, START to supervisor, conditional edges from supervisor on state["next"] (FINISH goes to END), and edges from orders and policy back to supervisor. Compile it into graph. Reply with only the code block.
+
+4. ask() and the order question
+Write a function ask(question) that streams my graph with graph.stream and, for each step, prints "supervisor -> " plus the route when the node is the supervisor, otherwise the node name and the content of its last message. Then call ask("Where is my order A1002?"). Reply with only the code block.
+
+5. Fix the tool: only real topics
+My policy agent sometimes calls search_policies with a topic that is not a key in POLICIES, so it finds nothing. Rewrite the first cell, with both tools, so that topic can only be "returns", "shipping" or "hours", using Literal. Keep everything else the same. Reply with only the code block.
