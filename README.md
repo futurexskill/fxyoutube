@@ -48,5 +48,6 @@ One folder per video. Each video description links to its folder.
 | AWS event-driven data pipeline: S3 → EventBridge → Step Functions → Glue Data Quality → Athena → SNS (capstone; hands-on lab) | [aws-capstone-data-pipeline](aws-capstone-data-pipeline/) |
 | Databricks CI/CD: Git folders, bundles (Declarative Automation Bundles), dev and prod targets, GitHub Actions workflow (hands-on lab) | [databricks-cicd-bundles](databricks-cicd-bundles/) |
 | LangGraph: build an AI agent with a tool, memory and human approval (Colab, hands-on lab) | [langgraph-agent-memory-human-approval](langgraph-agent-memory-human-approval/) |
+| Function calling and the agent loop from scratch, no framework (Colab, hands-on lab) | [function-calling-agent-loop-from-scratch](function-calling-agent-loop-from-scratch/) |
 
 More courses: https://futurexskills.com
