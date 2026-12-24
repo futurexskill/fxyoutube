@@ -1,6 +1,6 @@
 # Amazon Data Firehose: stream JSON to S3 as Parquet, then query it with Athena
 
-Setup sheet and SQL for the FutureX Skills hands-on lab video. Tested in the AWS console in December 2026, Region
+Setup sheet and SQL for the hands-on lab video. Tested in the AWS console in December 2026, Region
 US East (N. Virginia) `us-east-1`. Free to use.
 
 ## What you build

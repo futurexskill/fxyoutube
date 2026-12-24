@@ -1,6 +1,6 @@
 # Amazon DynamoDB: Streams to Lambda, Query vs Scan, GSI and TTL (hands-on lab)
 
-Lab files for the FutureX Skills hands-on video.
+Lab files for the hands-on video.
 
 ## What you build
 An on-demand DynamoDB table of orders (partition key `customer_id`, sort key `order_ts`). You read it with Query and with Scan and

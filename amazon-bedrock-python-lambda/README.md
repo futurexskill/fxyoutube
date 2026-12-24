@@ -1,6 +1,6 @@
 # Amazon Bedrock tutorial: call LLMs from Python and build your own API with Lambda
 
-Code and prompts for the FutureX Skills hands-on video. Tested in the AWS console and AWS CloudShell in December 2026,
+Code and prompts for the hands-on video. Tested in the AWS console and AWS CloudShell in December 2026,
 Region **us-east-1** (N. Virginia). Free to use.
 
 Everything runs in the browser: the AWS console and AWS CloudShell.

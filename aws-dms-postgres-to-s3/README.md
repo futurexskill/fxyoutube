@@ -1,6 +1,6 @@
 # AWS DMS: PostgreSQL to S3 with change data capture, Parquet and Athena (hands-on lab)
 
-Lab files for the FutureX Skills hands-on video.
+Lab files for the hands-on video.
 
 ## What you build
 A small private RDS for PostgreSQL 16 database with an `orders` table (200 rows), copied into an S3 data lake by AWS Database

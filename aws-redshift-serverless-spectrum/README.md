@@ -1,6 +1,6 @@
 # Amazon Redshift Serverless: load with COPY and query S3 with Spectrum
 
-Data files, policies and SQL for the FutureX Skills hands-on lab video. Tested in the AWS console in December 2026, Region
+Data files, policies and SQL for the hands-on lab video. Tested in the AWS console in December 2026, Region
 US East (N. Virginia) `us-east-1`. Free to use.
 
 ## What you build
