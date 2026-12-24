@@ -1,0 +1,7 @@
+Resources:
+  TourParam:
+    Type: AWS::SSM::Parameter
+    Properties:
+      Name: /cloudx-saa-tour/greeting
+      Type: String
+      Value: hello-from-cloudformation
